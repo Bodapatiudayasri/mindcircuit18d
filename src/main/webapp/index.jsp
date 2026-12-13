@@ -1,53 +1,52 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello Everyone</title>
-
-    <style>
-        body {
-            margin: 0;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: Arial, sans-serif;
-
-            background: linear-gradient(
-                135deg,
-                #ff0080,
-                #7928ca,
-                #00c6ff,
-                #00ff87
-            );
-            background-size: 300% 300%;
-            animation: gradient 8s ease infinite;
-        }
-
-        h1 {
-            color: white;
-            font-size: 55px;
-            text-align: center;
-            text-shadow: 3px 3px 10px rgba(0,0,0,0.4);
-            animation: bounce 2s infinite;
-        }
-
-        @keyframes gradient {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-15px); }
-        }
-    </style>
+    <title>My DevOps Journey</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>Hello Everyone! 🎉</h1>
+
+    <header>
+        <h1>🚀 DEVOPS HUB</h1>
+        <p>Learn Today. Deploy Tomorrow.</p>
+    </header>
+
+    <section class="welcome">
+        <h2>Welcome to My DevOps Journey!</h2>
+        <p>Dream Big. Learn DevOps. Become an Engineer.</p>
+        <button onclick="showMessage()">
+            Start Learning
+        </button>
+    </section>
+
+    <h2 class="heading">My DevOps Skills</h2>
+
+    <div class="container">
+        <div class="card">🐧<h3>Linux</h3>
+            <p>Learn Linux Commands</p></div>
+
+        <div class="card">☁️<h3>AWS</h3>
+            <p>Cloud Computing</p></div>
+
+        <div class="card">🔧<h3>Git & GitHub</h3>
+            <p>Version Control</p></div>
+
+        <div class="card">⚙️<h3>Jenkins</h3>
+            <p>CI/CD Pipeline</p></div>
+
+        <div class="card">🐳<h3>Docker</h3>
+            <p>Containerization</p></div>
+
+        <div class="card">☸️<h3>Kubernetes</h3>
+            <p>Container Management</p></div>
+    </div>
+
+    <footer>
+        <h2>Believe in Yourself! 🔥</h2>
+        <p>Future DevOps Engineer</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
