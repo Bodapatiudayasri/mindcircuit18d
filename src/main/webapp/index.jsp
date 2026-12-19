@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Learn DevOps And Grow</title>
+    <title>Learn DevOps And Grow More</title>
 
     <style>
         * {
